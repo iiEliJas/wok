@@ -120,7 +120,7 @@ typedef struct {
 **Header:** `wok/wokTest.h`
 
 **Description.** A named table of test cases.  Suites are registered explicitly
-in `tests/test_main.c`.
+by the host program.
 
 | Field | Type | Meaning |
 | :-- | :-- | :-- |

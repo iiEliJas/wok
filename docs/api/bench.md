@@ -502,13 +502,3 @@ wok_status wok_device_resolve(const char *device_name, wok_device_spec *out);
 `*out` left unchanged.
 
 **See also:** `wok_device_lookup`
-
-## Example
-
-`examples/bench.c` times a deterministic floating-point loop, builds a result,
-and prints its JSON:
-
-```bash
-cmake --build build/debug-asan-local --target wok_example_bench
-./build/debug-asan-local/wok_example_bench
-```

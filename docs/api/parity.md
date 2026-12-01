@@ -477,7 +477,7 @@ a zero dimension, a truncated or oversized file, or a size overflow.
 mark.  The loader validates the exact file size before reading the payload and
 never reads past it.
 
-**See also:** `wok_golden_save`, `docs/GOLDEN_FORMAT.md`
+**See also:** `wok_golden_save`
 
 ---
 
@@ -506,7 +506,7 @@ write, or close failure.
 padding and host endianness do not affect the file.  Saving a view writes its
 contiguous payload and does not preserve view metadata.
 
-**See also:** `wok_golden_load`, `docs/GOLDEN_FORMAT.md`
+**See also:** `wok_golden_load`
 
 ---
 
@@ -536,4 +536,4 @@ size overflow, a short read, or an oversized file is `WOK_ERR_IO`.
 accepts the file structure only; a corrupt file with plausible integers can
 still load.  Convert legacy data once if provenance matters.
 
-**See also:** `wok_golden_load`, `docs/GOLDEN_FORMAT.md`
+**See also:** `wok_golden_load`
