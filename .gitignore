@@ -1,0 +1,19 @@
+# Build output
+/build/
+/build-*/
+/out/
+
+# CMake / editors
+compile_commands.json
+CMakeUserPresets.json
+CMakeUserPresets.json.bak.*
+.cache/
+.clangd/
+.vscode/
+
+# Objects / archives
+*.o
+*.obj
+*.a
+*.so
+*.dylib
